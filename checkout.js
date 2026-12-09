@@ -13,16 +13,20 @@ function calcularSubtotal(itens) {
 }
 
 function contarItens(itens) {
-    // TODO: calcular a quantidade total
-    // de unidades presentes no carrinho.
+    let total = 0;
 
-    return 0;
+    for (let item of itens){
+        total += item.quantidade;
+    }
+    
+    return total;
 }
 
 
-// ========================================
-// SECAO 2 - CUPONS DE DESCONTO
-// ========================================
+
+// =======================================
+// SECAO 2 -CUPONS DE DESCONTO
+// =======================================
 
 function aplicarCupom(subtotal, codigo) {
     let total = subtotal;
